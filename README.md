@@ -52,8 +52,7 @@ Please review these items so the public portfolio is accurate and complete:
 ```text
 jagan-portfolio/
 ├── index.html
-├── README.md
-└── README.txt  (short setup note; optional)
+└── README.md
 ```
 
 ## Notes
